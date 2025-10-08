@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <script src="app.js"></script>
+    <title>Panaderia</title>
+</head>
+<body>
+    <div class="container">
+        <h1>panes</h1>
+
+        <a href="/obtenerUsuario" class="btn-query">
+            Obtener Todos los Usuarios
+        </a>
+        <div class="form-grid">
+
+            <div class="form-card card-create">
+                <h2 class="card-title title-create">Agregar Usuario</h2>
+                <form action="/agregarUsuario" method="post">
+                    <input type="text" name="id" placeholder="ID del Usuario" required>
+                    <input type="text" name="nombre" placeholder="Nombre de Usuario" required>
+                    
+                    <button type="submit" class="btn-create">
+                        Agregar Usuario
+                    </button>
+                </form>
+            </div>
+
+            <div class="form-card card-delete">
+                <h2 class="card-title title-delete">Borrar Usuario</h2>
+                <form action="/borrarUsuario" method="post">
+                    <input type="text" name="id" placeholder="Ingresa el nombre a borrar" required>
+                    
+                    <button type="submit" class="btn-delete">
+                        Borrar Usuario
+                    </button>
+                </form>
+            </div>
+
+ 
+            <div class="form-card card-update">
+                <h2 class="card-title title-update">Actualizar Usuario</h2>
+                <form action="/actualizarUsuario" method="post">
+
+                    <input type="text" name="nombre" placeholder="ID del usuario a modificar" required>
+                    
+                    <input type="text" name="nuevoNombre" placeholder="Ingresa el nuevo nombre" required>
+                    
+                    <button type="submit" class="btn-update">
+                        Actualizar Usuario
+                    </button>
+                </form>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>
