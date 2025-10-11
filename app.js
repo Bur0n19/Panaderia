@@ -2,12 +2,14 @@ const express = require("express")
 const mysql= require("mysql2")
 var bodyParser=require('body-parser')
 var app=express()
+
 var con=mysql.createConnection({
-    host:'localhost',
-    user:'root',
-    password:'n0m3l0',
-    database:'panaderia'
+    host:'bur0n19.bullnodes.com',
+    user:'bur0n19bullnodes_root',
+    password:'P4ntr019_',
+    database:'bur0n19bullnodes_panaderia'
 })
+
 con.connect();
 
 app.use(bodyParser.json())
